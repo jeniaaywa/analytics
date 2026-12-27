@@ -1,40 +1,36 @@
 /* ЕДИНЫЙ ФАЙЛ СТИЛЕЙ ПРОЕКТА. Цвета разделов — только в блоках body.pal-* ниже. */
 
 /* ================= ПАЛИТРЫ РАЗДЕЛОВ (цвета отличаются только здесь) ================= */
+/* WB — пудровые тона, тёмные элементы чуть темнее */
 :root, body.pal-wb{
-  --paper:#FBF8F4; --cream:#F3EAE0; --cream2:#EBDFD2;
-  --pink:#E4C2CA; --pink2:#D3A0AC; --accent:#B0677A;
-  --ink:#241F1D; --ink2:#4A423E; --muted:#6E615A;
-  --rule:#DCD0C4; --rule2:#E9DFD4;
-  --ok:#5E7A5A; --bad:#A24E5E; --warn:#A8792F;
+  --paper:#FBF8F4; --cream:#F1E4DA; --cream2:#E7D6CA;
+  --pink:#E0BAC4; --pink2:#C994A4; --accent:#9C5569;
+  --ink:#1E1917; --ink2:#3C3431; --muted:#5F524B;
+  --rule:#CDBBAD; --rule2:#E3D3C6;
+  --ok:#516E4D; --bad:#95403F; --warn:#96662A;
 }
+/* XWAY — бирюза в смеси с манго */
 body.pal-xway{
-  --paper:#FBF8F4; --cream:#F3EAE0; --cream2:#EBDFD2;
-  --pink:#D7ECE9; --pink2:#9FD3CC; --accent:#0E7C7B;
-  --ink:#241F1D; --ink2:#4A423E; --muted:#6E615A;
-  --rule:#DCD0C4; --rule2:#E9DFD4;
-  --ok:#0E7C7B; --bad:#B1502F; --warn:#B08028;
+  --paper:#FAF8F2; --cream:#F4E7D2; --cream2:#EEDABB;
+  --pink:#D5ECE8; --pink2:#8ECFC6; --accent:#0E7C7B;
+  --ink:#1D2723; --ink2:#37443F; --muted:#5A6A63;
+  --rule:#CFC9B7; --rule2:#E7E0CE;
+  --ok:#0E7C7B; --bad:#B1502F; --warn:#D08A1E;
+  --mango:#D08A1E; --mango-l:#F4E7D2;
 }
+/* Wildbox — шоколад/какао (родные цвета) */
 body.pal-wildbox{
   --paper:#E9D7BF; --cream:#e5d0b8; --cream2:#dcc3a6;
   --pink:#d9bba0; --pink2:#c69c7c; --accent:#8b4bf0;
   --ink:#2b1a11; --ink2:#33200f; --muted:#6b5038;
   --rule:rgba(43,26,17,.28); --rule2:rgba(43,26,17,.14);
   --ok:#256b4b; --bad:#9c3520; --warn:#8a5f12;
-  /* родные имена Wildbox-шаблона */
   --milk:#b08f72; --milk2:#9c7c60; --cocoa:#2b1a11; --cocoa2:#33200f;
   --caramel:#8a5a34; --choco:#3d2415; --dark:#1e1008; --purple:#8b4bf0;
   --good:#256b4b; --line:rgba(43,26,17,.24);
 }
 body.pal-wildbox{background:linear-gradient(180deg,#bd9d80 0%,var(--milk) 38%,#a3856a 100%);background-attachment:fixed}
 
-:root{
-  --paper:#FBF8F4; --cream:#F3EAE0; --cream2:#EBDFD2;
-  --pink:#E4C2CA; --pink2:#D3A0AC; --accent:#B0677A;
-  --ink:#241F1D; --ink2:#4A423E; --muted:#6E615A;
-  --rule:#DCD0C4; --rule2:#E9DFD4;
-  --ok:#5E7A5A; --bad:#A24E5E; --warn:#A8792F;
-}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{background:var(--paper);color:var(--ink);
