@@ -1,15 +1,14 @@
 # Lovely Nails · аналитика
 
-Закрытая зона. Вход: логин `aywa` + общий пароль.
+Структура:
 
 | Раздел | Адрес |
 |---|---|
-| Хаб | / |
-| WB кабинет | /analitycs/lovely-wb/ |
-| Wildbox рынок | /analitycs/lovely-wildbox/ |
-| Wildbox полный | /analitycs/lovely-wildbox/full.html |
-| XWay реклама | /analitycs/lovely-xway/ |
+| Космос (без текста) | /analitycs/ |
+| Вход Lovely (логин+пароль) | /analitycs/lovely-analytics/ |
+| Wildberries | /analitycs/lovely-analytics/wildberries/ |
+| XWAY | /analitycs/lovely-analytics/xway/ |
+| Wildbox (полный дашборд) | /analitycs/lovely-analytics/wildbox/ |
 
-Все страницы зашифрованы AES-256-GCM. Ключ выводится из пароля в браузере и после первого входа
-кэшируется локально, поэтому соседние дашборды открываются без пароля.
-Обновлено: 27.12.2026 06:03
+Вход один на всю группу: логин `aywa` + общий пароль; после первого входа ключ кэшируется в браузере.
+Обновлено: 27.12.2026 13:19
