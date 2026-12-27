@@ -545,3 +545,9 @@ body.pal-wildbox .eyebrow{font-size:11px;letter-spacing:1.5px;font-weight:600;te
 body.pal-wildbox .meta{font-size:11.5px;letter-spacing:1.1px;line-height:1.5}
 body.pal-wildbox .hint{font-size:13px;line-height:1.4;max-width:90ch}
 body.pal-wildbox .sub{font-size:13px}
+/* иконка-подсказка вместо поясняющего текста */
+.info{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border:1px solid var(--rule);color:var(--muted);font-size:10px;line-height:1;cursor:help;margin-left:8px;vertical-align:2px;font-style:normal}
+.info:hover{color:var(--accent);border-color:var(--accent)}
+body.pal-wildbox .info{border-color:var(--line);color:var(--cocoa2)}
+body.pal-wildbox .info:hover{color:var(--purple);border-color:var(--purple)}
+
